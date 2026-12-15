@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AuditTrail/AuditTrail.csproj" />
+  <Project Path="samples/CustomerDemo/CustomerDemo.csproj" />
+</Solution>
