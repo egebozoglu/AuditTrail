@@ -5,9 +5,21 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Version>0.1.0-preview.1</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <Description>Opt-in field auditing for tracked EF Core writes.</Description>
+    <PackageId>EgeBozoglu.AuditTrail</PackageId>
+    <Authors>Nazif Ege Bozoglu</Authors>
+    <Description>Opt-in audit logging for EF Core 10. Track inserts, updates and deletes with field-level redaction, actor IDs and transactional audit writes.</Description>
+    <PackageProjectUrl>https://github.com/egebozoglu/AuditTrail</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/egebozoglu/AuditTrail.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>audit-trail;audit-logging;ef-core;entity-framework-core;change-tracking;data-privacy;redaction</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>First preview for tracked EF Core writes with a single permanent Guid key. Includes opt-in fields, redaction and actor tracking.</PackageReleaseNotes>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Package.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="" />
   </ItemGroup>
 </Project>
